@@ -1,8 +1,4 @@
 
--- Depression Data Analysis using MySQL
--- Created by Nabadiganta Acharjee
-
--- Income-wise count of cases
 SELECT income, COUNT(*) AS num_cases
 FROM depression_data
 GROUP BY income
@@ -195,7 +191,3 @@ SELECT
 FROM 
     depression_data;
 
--- End of the project
--- You can get the complete analysis of the depression data through these queries
--- Thanks and regards
--- Created by Nabadiganta Acharjee
