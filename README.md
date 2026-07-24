@@ -46,4 +46,4 @@ A correlation analysis is performed between income and history of mental illness
 
 
 # Conclusion
-This data analysis provides valuable insights into the factors associated with depression, highlighting key relationships and patterns that can be useful for further research and intervention strategies. The SQL queries used in this analysis demonstrate how complex data can be explored and understood through relational database techniques.
+This data analysis provides valuable insights into the factors associated with depression, highlighting key relationships and patterns that can be useful for further research and intervention strategies. 

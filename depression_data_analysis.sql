@@ -4,10 +4,10 @@ FROM depression_data
 GROUP BY income
 ORDER BY income;
 
--- Count the total number of rows
+
 SELECT COUNT(*) AS total_rows FROM depression_data;
 
--- Get a summary of age distribution
+
 SELECT MIN(age) AS min_age, MAX(age) AS max_age, AVG(age) AS average_age FROM depression_data;
 
 -- Count of unique values in each categorical column
